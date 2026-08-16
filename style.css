@@ -117,10 +117,11 @@ body {
 }
 
 .logo-image {
-  width: 430px;
+  width: 120px;
   max-width: 100%;
   height: auto;
   display: block;
+  object-fit: contain;
   filter: drop-shadow(0 3px 6px rgba(13, 71, 161, 0.12));
 }
 
